@@ -1,0 +1,26 @@
+.main-frame {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: url('./../assets/we.jpg') no-repeat top left;
+  background-size: cover;
+  height: 80vh;
+}
+
+.intro-name {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.intro-line {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 6px;
+}
+
+.intern-line {
+  font-size: 16px;
+  color: #777;
+}

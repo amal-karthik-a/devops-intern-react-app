@@ -1,0 +1,71 @@
+.con-main {
+  padding: 120px 20px 50px;
+  text-align: center;
+}
+
+.con-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  padding: 0 10px;
+}
+
+.con-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.con-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 22px rgba(0,0,0,0.15);
+}
+
+.con-icon {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.con-card h3 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.con-card p {
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.con-card a {
+  color: #5d8399c7;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 550;
+}
+
+#lnkdln{
+    color: rgb(54, 182, 233);
+}
+
+#phn{
+    color: rgba(10, 214, 146, 0.856);
+}
+
+#clg{
+    color: rgb(238, 162, 47);
+}
+
+#loc{
+    color: rgba(241, 29, 29, 0.849);
+}
+
+#email{
+    color: rgba(10, 206, 255, 0.582);
+}
+
+.con-card a:hover {
+  text-decoration: underline;
+}
